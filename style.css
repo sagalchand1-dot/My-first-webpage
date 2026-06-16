@@ -1,0 +1,207 @@
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 100px 20px 20px;
+  background-color: black;
+  color: white;
+}
+
+nav a {
+  margin-right: 15px;
+  color: pink;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: hotpink;
+}
+
+h1,
+h2 {
+  color: pink;
+}
+
+p {
+  font-size: 16px;
+}
+
+.highlight {
+  background-color: #222;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+#special-heading {
+  color: yellow;
+  text-align: center;
+}
+
+.content-box {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 15px;
+  box-sizing: border-box;
+  background-color: pink;
+  color: black;
+}
+
+.highlight-text {
+  color: yellow;
+  font-weight: bold;
+}
+
+.main-content {
+  position: relative;
+  margin-top: 40px;
+}
+
+.important-box {
+  position: absolute;
+  top: 20px;
+  right: 0;
+  background: pink;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.sticky-heading {
+  position: sticky;
+  top: 80px;
+  background: black;
+  padding: 10px 0;
+}
+
+hr {
+  border-color: pink;
+  margin: 20px 0;
+}
+
+.inline-example {
+  text-align: center;
+}
+
+   #BOOTSTRAP NAVBAR OVERRIDES
+  
+.navbar {
+  background-color: #111 !important;
+  padding: 20px;
+}
+
+.navbar-brand {
+  color: pink !important;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar-brand:hover {
+  color: hotpink !important;
+}
+
+.nav-link {
+  color: pink !important;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: hotpink !important;
+}
+
+.navbar-toggler {
+  border-color: pink;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='pink' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+   #PHOTOS PAGE — FLEXBOX GALLERY
+  
+
+.photos-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* <= 768px : 1 per row (default) */
+.photos-flex img {
+  flex: 1 1 100%;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid pink;
+  border-radius: 5px;
+  display: block;
+}
+
+/* 769px – 1024px : 2 per row */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .photos-flex img {
+    flex: 1 1 calc(50% - 5px);
+    max-width: calc(50% - 5px);
+  }
+}
+
+/* > 1024px : 4 per row */
+@media (min-width: 1025px) {
+  .photos-flex img {
+    flex: 1 1 calc(25% - 8px);
+    max-width: calc(25% - 8px);
+  }
+}
+
+   PHOTOS PAGE — CSS GRID GALLERY
+
+
+.photos-grid {
+  display: grid;
+  gap: 10px;
+  margin-top: 15px;
+  grid-template-columns: 1fr;
+}
+
+.photos-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid pink;
+  border-radius: 5px;
+  display: block;
+}
+
+/* 769px – 1024px : 2 columns */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .photos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* > 1024px : 4 columns */
+@media (min-width: 1025px) {
+  .photos-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+   #PHOTOS SECTION LABELS
+ 
+
+.photos-section {
+  margin-bottom: 40px;
+}
+
+.photos-section h2 {
+  color: pink;
+  margin-bottom: 5px;
+}
